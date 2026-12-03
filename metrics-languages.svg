@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="302.57716795291276" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="302.57716795291276" y="0" width="96.03408265189253" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="398.61125060480526" y="0" width="24.747765533988883" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="423.3590161387941" y="0" width="19.519175765275346" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="442.87819190406947" y="0" width="17.121808095930483" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="302.4893008722642" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="302.4893008722642" y="0" width="96.13977675574485" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="398.62907762800904" y="0" width="24.74057889157049" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="423.3696565195795" y="0" width="19.513507482361717" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="442.8831640019412" y="0" width="17.116835998058747" height="8" fill="#fcb32c"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>65.78%</div>
+                                <div>65.76%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -72,7 +72,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>20.88%</div>
+                                <div>20.90%</div>
                             </small>
                         </div>
                         <div class="field language details">
