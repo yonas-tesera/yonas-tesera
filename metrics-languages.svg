@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="303.29144393855097" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="303.29144393855097" y="0" width="95.6520276779981" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="398.94347161654906" y="0" width="24.61383663357798" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="423.55730825012705" y="0" width="19.41354272363447" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="442.9708509737615" y="0" width="17.02914902623851" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="297.488906917418" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="297.488906917418" y="0" width="92.45107141738653" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="389.9399783348045" y="0" width="27.506000678034642" height="8" fill="#fcb32c"/>
+                    <rect mask="url(#languages-bar)" x="417.44597901283913" y="0" width="23.790144586660244" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="441.23612359949936" y="0" width="18.76387640050056" height="8" fill="#e34c26"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,18 +37,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>65.93%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Python
-                            </div>
-                            <small>
-                                <div>5.35%</div>
+                                <div>64.67%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -59,7 +48,18 @@
                                 MDX
                             </div>
                             <small>
-                                <div>3.70%</div>
+                                <div>5.98%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                HTML
+                            </div>
+                            <small>
+                                <div>4.08%</div>
                             </small>
                         </div>
                     </section>
@@ -72,18 +72,18 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>20.79%</div>
+                                <div>20.10%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                HTML
+                                Python
                             </div>
                             <small>
-                                <div>4.22%</div>
+                                <div>5.17%</div>
                             </small>
                         </div>
                     </section>
